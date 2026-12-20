@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.db
+export.json
+.pytest_cache/
+build/
+dist/
